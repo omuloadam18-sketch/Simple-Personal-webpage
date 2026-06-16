@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar fixed at top */
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #333;
+  padding: 10px;
+}
+
+#navbar .nav-link {
+  color: white;
+  text-decoration: none;
+  margin-right: 15px;
+}
+
+#navbar .nav-link:hover {
+  color: #ffcc00;
+}
+
+/* Welcome section styling */
+#welcome-section {
+  height: 100vh;
+  display: flex;              /* Flexbox usage */
+  justify-content: center;
+  align-items: center;
+  background: lightblue;
+}
+
+/* Projects section */
+#projects {
+  padding: 50px;
+  background: #f0f0f0;
+}
+
+.project-tile {
+  display: block;
+  margin: 20px 0;
+  color: #007acc;
+  text-decoration: none;
+}
+
+.project-tile:hover {
+  color: #005fa3;
+}
+
+/* Media query for responsiveness */
+@media (max-width: 600px) {
+  #navbar {
+    text-align: center;
+  }
+  #navbar .nav-link {
+    display: block;
+    margin: 10px 0;
+  }
+}
